@@ -106,6 +106,9 @@ function stage_name(title) {
     case 'GROUP_STAGE':
       return "دور المجموعات";
 
+    case 'LAST_32':
+      return "دور الـ32";
+
     case 'LAST_16':
       return "دور الـ16";
 
